@@ -3,7 +3,7 @@ import java.io.*;
 
 public class App {
     public static void main(String[] args) throws IOException {
-       File pasta = new File("casos");
+       File pasta = new File("./src/casos");
 
        File[]arquivos = pasta.listFiles((dir, name) -> name.endsWith(".txt"));
        if(arquivos == null || arquivos.length == 0){
