@@ -1,0 +1,13 @@
+Casos, Processadores, Tempo_MIN, Tempo_MAX
+caso-enunciado.txt,4, 2178, 2337
+caso10.txt,5, 1568, 1568
+caso100.txt,12, 3315, 3315
+caso1000.txt,33, 8994, 8769
+caso10000.txt,102, 27311, 27426
+caso200.txt,16, 4441, 4699
+caso2000.txt,46, 15010, 13886
+caso5.txt,4, 783, 783
+caso500.txt,24, 7523, 6966
+caso5000.txt,72, 20835, 20640
+caso6.txt,4, 1157, 1157
+caso7.txt,4, 767, 767
