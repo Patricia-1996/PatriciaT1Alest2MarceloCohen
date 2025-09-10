@@ -1,4 +1,3 @@
-digraph G {
 # Proc 143
 otdn_303 -> roh_311
 roh_311 -> va_345

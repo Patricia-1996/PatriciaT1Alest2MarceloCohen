@@ -16,6 +16,7 @@ public class App {
     PrintWriter csv = new PrintWriter(new FileWriter("resultados.csv"));
     csv.println("Casos, Processadores, Tempo_MIN, Tempo_MAX");
 
+
 for(File arquivo:arquivos){
     Scanner sc = new Scanner(arquivo);
 
